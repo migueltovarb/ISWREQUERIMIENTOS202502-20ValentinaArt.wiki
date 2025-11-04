@@ -27,6 +27,11 @@ El objetivo principal es digitalizar y optimizar el proceso de pedidos, mejorar 
 
 ## 1.5 Referencias
 * Plantilla IEEE SRS – Karl Wiegers (1999).
+[Template SRS.pdf](https://github.com/user-attachments/files/23322593/Template.SRS.pdf)
+* Casos de uso
+[Casos de uso.docx](https://github.com/user-attachments/files/23322600/Casos.de.uso.docx)
+* Requerimientos funcionales y No funcionales
+[Requerimientos Funcionales y No Funcionales.docx](https://github.com/user-attachments/files/23322607/Requerimientos.Funcionales.y.No.Funcionales.docx)
 * Entrevista con el cliente (levantamiento de requerimientos).
 
 # 2. Descripción general
