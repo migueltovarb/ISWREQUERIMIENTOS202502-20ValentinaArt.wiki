@@ -99,7 +99,7 @@ Dependencias:
   * Carrito de compras.
   * Estado del pedido en tiempo real.
   * Panel de administrador y reportes.
-
+<img width="1344" height="768" alt="Paleta de colores" src="https://github.com/user-attachments/assets/435e1c3c-a8c7-43e8-9156-de1c724399d4" />
 
 ## 3.2 Interfaces de hardware
 * No requiere hardware especial, solo un dispositivo con conexión a internet.
