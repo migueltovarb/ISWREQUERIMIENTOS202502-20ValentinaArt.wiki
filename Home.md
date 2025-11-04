@@ -85,24 +85,28 @@ Dependencias:
 ## 3.1 Interfaces de usuario
 * Interfaz intuitiva y responsive (adaptable a móviles y PC).
 * Pantallas principales:
-Página de inicio con menú y login.
-Catálogo de productos con filtros.
-Carrito de compras.
-Estado del pedido en tiempo real.
-Panel de administrador y reportes.
+  * Página de inicio con menú y login.
+  * Catálogo de productos con filtros.
+  * Carrito de compras.
+  * Estado del pedido en tiempo real.
+  * Panel de administrador y reportes.
 
 
-3.2 Interfaces de hardware
-•	No requiere hardware especial, solo un dispositivo con conexión a internet.
-•	Compatible con pantallas táctiles (móviles o tablets).
-3.3 Interfaces de software
-•	Integración con:
-o	Pasarelas de pago: PSE, Nequi, Daviplata.
-o	Correo electrónico (para notificaciones).
-o	API de mapas para ubicación de pedidos.
-o	Base de datos para usuarios, pedidos y productos.
-3.4 Interfaces de comunicaciones
-•	Comunicación mediante HTTP/HTTPS.
-•	Envío de notificaciones por correo electrónico y alertas web.
-•	Cifrado de datos sensibles mediante SSL/TLS.
-•	Copias de seguridad automáticas diarias.
+## 3.2 Interfaces de hardware
+* No requiere hardware especial, solo un dispositivo con conexión a internet.
+* Compatible con pantallas táctiles (móviles o tablets).
+## 3.3 Interfaces de software
+* Integración con:
+  * Pasarelas de pago: PSE, Nequi, Daviplata.
+  * Correo electrónico (para notificaciones).
+  * API de mapas para ubicación de pedidos.
+  * Base de datos para usuarios, pedidos y productos.
+## 3.4 Interfaces de comunicaciones
+* Comunicación mediante HTTP/HTTPS.
+* Envío de notificaciones por correo electrónico y alertas web.
+* Cifrado de datos sensibles mediante SSL/TLS.
+* Copias de seguridad automáticas diarias.
+
+# 4. Características del sistema
+## 4.1 Registro e inicio de sesión de usuarios
+
