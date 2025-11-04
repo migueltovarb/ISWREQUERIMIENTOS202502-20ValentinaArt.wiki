@@ -51,7 +51,9 @@ Principales funciones del sistema:
 ________________________________________
 ## 2.3 Clases y características de los usuarios
 
-| Tipo de Usuario | Descripcion | Funciones Principales |
-|-------------------------------------------------------|
-| Cliente | Persona que realiza pedidos | Crear cuenta, hacer pedido, pagar, calificar servicio |
+| Rol | Descripción |
+|:---|:---|
+| Paciente | Gestiona citas, historial y perfil |
+| Médico | Administra disponibilidad |
+| Administrador | Gestiona usuarios, reportes |
 
