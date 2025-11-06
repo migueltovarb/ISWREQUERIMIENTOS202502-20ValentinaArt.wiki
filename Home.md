@@ -1,3 +1,10 @@
+# Especificación de requisitos de software (SRS)
+
+## Proyecto: Plataforma de Pedidos para un Restaurante
+## Versión: 1.0
+## Preparado por: Karen Valentina Arteaga Realpe
+## Fecha: 03 de Noviembre del 2025
+
 # 1. Introducción
 ## 1.1 Objetivo
 El propósito de este documento es especificar los requisitos del sistema “Plataforma de Pedidos para un Restaurante”. Este software permitirá a los clientes realizar pedidos en línea, personalizar sus órdenes, elegir entre recoger o recibir a domicilio, y realizar pagos por diversos métodos.
