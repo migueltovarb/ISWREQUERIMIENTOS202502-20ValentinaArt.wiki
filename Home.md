@@ -1,8 +1,11 @@
 # Especificación de requisitos de software (SRS)
 
 Proyecto: Plataforma de Pedidos para un Restaurante
+
 Versión: 1.0
+
 Preparado por: Karen Valentina Arteaga Realpe
+
 Fecha: 03 de Noviembre del 2025
 
 # 1. Introducción
