@@ -118,4 +118,63 @@ Dependencias:
 
 # 4. Características del sistema
 ## 4.1 Registro e inicio de sesión de usuarios
+### 4.1.1 Módulo de Gestión de Usuarios
+
+Objetivo: Registro, inicio de sesión y administración de cuentas de usuario (clientes, empleados y administrador).
+| Código | Título |
+|--------|--------|
+|  | Registro de Usuario |
+|  | Inicio de Sesión |
+
+### 4.1.2 Módulo de Pedidos
+
+Objetivo: Permitir la gestión completa de los pedidos del cliente (creación, personalización, modificación, pago y seguimiento).
+| Código | Título |
+|--------|--------|
+|  | Realizar Pedido |
+|  | Personalizar Pedido |
+|  | Confirmas Pedido |
+|  | Cancelar Pedido |
+|  | Consultar Estado del Pedido |
+
+### 4.1.3 Módulo de Pagos y Facturación
+
+Objetivo: Gestionar el proceso de pago y generar comprobantes automáticos.
+| Código | Título |
+|--------|--------|
+|  | Proceso Pago |
+|  | Generar Factura Electrónica |
+
+### 4.1.4 Módulo de Fidelización
+
+Objetivo: Recompensar la lealtad de los clientes mediante un sistema de puntos acumulables por compra, que puedan canjearse por descuentos o beneficios.
+| Código | Título |
+|--------|--------|
+|  | Sistema de Puntos |
+
+### 4.1.5 Módulo de Administración
+
+Objetivo: Permitir al administrador gestionar el menú, precios, productos y generar reportes de ventas y clientes frecuentes.
+| Código | Título |
+|--------|--------|
+|  | Gestión del Menú |
+|  | Generación de Reportes |
+
+### 4.1.6 Módulo de Comunicación y Notificaciones
+
+Objetivo: Mantener informados a los clientes sobre el estado de sus pedidos mediante notificaciones automáticas y alertas dentro de la plataforma.
+| Código | Título |
+|--------|--------|
+|  | Envió de Notificaciones |
+
+### 4.1.7 Módulo de Reseñas y Calificaciones
+
+Objetivo: Permitir que los clientes califiquen sus pedidos y dejen comentarios sobre los productos y el servicio recibido.
+| Código | Título |
+|--------|--------|
+|  | Calificación del Pedido |
+
+
+
+
 
