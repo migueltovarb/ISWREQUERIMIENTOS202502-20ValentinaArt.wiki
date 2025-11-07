@@ -53,7 +53,7 @@ La plataforma reemplaza el sistema manual o telefónico de pedidos. Será una ap
 * Empleados: gestionan la preparación y entrega.
 * Administrador: controla el menú, precios, inventario y reportes.
 El sistema se conectará a una base de datos central donde se almacenarán los pedidos, usuarios y productos.
-<img width="1024" height="1024" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/f43882d4-bf72-4c25-ae95-2e447b1d5e8f" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/13bff4bf-02f1-4487-a458-04c840dfe545" />
 
 ## 2.2 Funciones del producto
 Principales funciones del sistema:
