@@ -127,8 +127,7 @@ Dependencias:
 * Copias de seguridad automáticas diarias.
 
 # 4. Características del sistema
-## 4.1 Registro e inicio de sesión de usuarios
-### 4.1.1 Módulo de Gestión de Usuarios
+## 4.1 Módulo de Gestión de Usuarios
 
 Objetivo: Registro, inicio de sesión y administración de cuentas de usuario (clientes, empleados y administrador).
 | Código | Título |
@@ -136,7 +135,7 @@ Objetivo: Registro, inicio de sesión y administración de cuentas de usuario (c
 | [HU001](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/1) | Registro de Usuario |
 | [HU002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/2) | Inicio de Sesión |
 
-### 4.1.2 Módulo de Pedidos
+## 4.2 Módulo de Pedidos
 
 Objetivo: Permitir la gestión completa de los pedidos del cliente (creación, personalización, modificación, pago y seguimiento).
 | Código | Título |
@@ -147,7 +146,7 @@ Objetivo: Permitir la gestión completa de los pedidos del cliente (creación, p
 | [HU006](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/6) | Cancelar Pedido |
 | [HU007](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/7) | Consultar Estado del Pedido |
 
-### 4.1.3 Módulo de Pagos y Facturación
+## 4.3 Módulo de Pagos y Facturación
 
 Objetivo: Gestionar el proceso de pago y generar comprobantes automáticos.
 | Código | Título |
@@ -155,14 +154,14 @@ Objetivo: Gestionar el proceso de pago y generar comprobantes automáticos.
 | [HU008](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/8) | Proceso Pago |
 | [HU009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/9) | Generar Factura Electrónica |
 
-### 4.1.4 Módulo de Fidelización
+## 4.4 Módulo de Fidelización
 
 Objetivo: Recompensar la lealtad de los clientes mediante un sistema de puntos acumulables por compra, que puedan canjearse por descuentos o beneficios.
 | Código | Título |
 |--------|--------|
 | [HU010](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/10) | Sistema de Puntos |
 
-### 4.1.5 Módulo de Administración
+## 4.5 Módulo de Administración
 
 Objetivo: Permitir al administrador gestionar el menú, precios, productos y generar reportes de ventas y clientes frecuentes.
 | Código | Título |
@@ -170,14 +169,14 @@ Objetivo: Permitir al administrador gestionar el menú, precios, productos y gen
 | [HU011](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/11) | Gestión del Menú |
 | [HU012](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/12) | Generación de Reportes |
 
-### 4.1.6 Módulo de Comunicación y Notificaciones
+## 4.6 Módulo de Comunicación y Notificaciones
 
 Objetivo: Mantener informados a los clientes sobre el estado de sus pedidos mediante notificaciones automáticas y alertas dentro de la plataforma.
 | Código | Título |
 |--------|--------|
 | [HU013](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-20ValentinaArt/issues/13) | Envió de Notificaciones |
 
-### 4.1.7 Módulo de Reseñas y Calificaciones
+## 4.7 Módulo de Reseñas y Calificaciones
 
 Objetivo: Permitir que los clientes califiquen sus pedidos y dejen comentarios sobre los productos y el servicio recibido.
 | Código | Título |
