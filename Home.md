@@ -1,4 +1,4 @@
-# 🍽️ Sistema Web de Pedidos y Gestión de Restaurante
+# 🍽️ Plataforma de Pedidos para un Restaurante
 
 ## Descripción del Proyecto
 
